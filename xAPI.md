@@ -8,9 +8,9 @@ A partir deste ambiente descentralizado, a iniciativa *Advanced Distributed Lear
 
 ### Objetivos do xAPI
 
-Os principais objetivos do xAPI são³:
+Os principais objetivos do xAPI são:
 
-* Facilitar a compreensão e comparação de experiências de aprendizagem e seus resultados, independentemente do contexto, plataforma ou tecnologia em que foram registrados³.
-* Maximizar a interoperabilidade de serviços que criam, coletam, armazenam e processam informações sobre experiências de aprendizagem³.
-* Servir como guia para quem deseja construir aplicações que estejam em conformidade e implementem esta especificação³.
-* Fornecer critérios para testar a conformidade com a especificação³.
+* Facilitar a compreensão e comparação de experiências de aprendizagem e seus resultados, independentemente do contexto, plataforma ou tecnologia em que foram registrados.
+* Maximizar a interoperabilidade de serviços que criam, coletam, armazenam e processam informações sobre experiências de aprendizagem.
+* Servir como guia para quem deseja construir aplicações que estejam em conformidade e implementem esta especificação.
+* Fornecer critérios para testar a conformidade com a especificação.
