@@ -4,7 +4,7 @@ A **Experience API (xAPI)**, ou API de Experiência, é uma especificação que 
 
 ## Ambientes Virtuais de Aprendizagem (AVAs)
 
-Vários AVAs no mercado oferecem suporte para o padrão xAPI, permitindo um rastreamento de aprendizado mais rico e detalhado. Embora plataformas como o **Moodle** dependam de plugins para essa funcionalidade, outros sistemas já incorporam o suporte de forma mais integrada ou também por meio de extensões. Entre as alternativas, destacam-se:
+Vários AVAs no mercado oferecem suporte para o padrão xAPI, permitindo um rastreamento de aprendizado mais rico e detalhado. Embora plataformas como o **[[Moodle]]** dependam de plugins para essa funcionalidade, outros sistemas já incorporam o suporte de forma mais integrada ou também por meio de extensões. Entre as alternativas, destacam-se:
 
 * **[[Moodle]]:** Uma das plataformas de código aberto mais utilizadas no mundo, o [[Moodle]] não possui suporte nativo ao xAPI em seu núcleo. A integração é realizada por meio de plugins. Alguns plugins, como o **Logstore xAPI**.
 * **Canvas LMS:** Um popular AVA, especialmente no setor acadêmico, que pode ser integrado com xAPI para rastrear atividades de aprendizagem.
