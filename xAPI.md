@@ -31,3 +31,114 @@ Os principais objetivos do xAPI são:
     * `timestamp`: O tempo em que a experiência ocorreu, formatado conforme ISO 8601. Se não for fornecido pelo Learning Record Provider, o LRS o preencherá.
     * `stored`: O tempo em que o Statement é armazenado pelo LRS. Esta propriedade é definida e sobrescrita pelo LRS.
     * `authority` (Autoridade): Fornece informações sobre quem ou o que afirmou que o Statement é verdadeiro (o usuário autenticado ou um sistema/aplicação). O LRS geralmente sobrescreve esta propriedade com base nas credenciais usadas para enviar o Statement.
+
+#### Exemplo de Statement xAPI
+
+O JSON a seguir representa um aluno que completou uma tentativa de um questionário.
+
+```json
+{
+    "id": "afe7ef2e-bbc0-4ed2-b754-7b268aef8830",
+    "actor": {
+        "account": {
+            "homePage": "http://localhost:8000",
+            "name": "4"
+        }
+    },
+    "verb": {
+        "id": "[http://adlnet.gov/expapi/verbs/completed](http://adlnet.gov/expapi/verbs/completed)",
+        "display": {
+            "en": "Completed"
+        }
+    },
+    "object": {
+        "id": "http://localhost:8000/mod/quiz/attempt.php?attempt=11&cmid=14",
+        "objectType": "Activity",
+        "definition": {
+            "type": "[http://adlnet.gov/expapi/activities/attempt](http://adlnet.gov/expapi/activities/attempt)",
+            "name": {
+                "en": "String Variables Review Quiz Attempt 11"
+            }
+        }
+    },
+    "result": {
+        "score": {
+            "raw": 60.60609,
+            "min": 0,
+            "max": 100,
+            "scaled": 0.21212180000000003
+        },
+        "completion": true,
+        "success": false,
+        "duration": "PT165S"
+    },
+    "context": {
+        "platform": "Moodle",
+        "registration": "2d25773d-5da6-5acb-b117-5c650465f393",
+        "language": "en",
+        "contextActivities": {
+            "parent": [
+                {
+                    "objectType": "Activity",
+                    "id": "http://localhost:8000/mod/quiz/view.php?id=14",
+                    "definition": {
+                        "type": "[http://adlnet.gov/expapi/activities/assessment](http://adlnet.gov/expapi/activities/assessment)",
+                        "name": {
+                            "en": "String Variables Review Quiz"
+                        }
+                    }
+                },
+                {
+                    "objectType": "Activity",
+                    "id": "http://localhost:8000/course/view.php?id=7",
+                    "definition": {
+                        "type": "[https://w3id.org/xapi/cmi5/activitytype/course](https://w3id.org/xapi/cmi5/activitytype/course)",
+                        "name": {
+                            "en": "Python for Beginners 1 - Python Language Basics"
+                        }
+                    }
+                }
+            ],
+            "category": [
+                {
+                    "objectType": "Activity",
+                    "id": "http://localhost:8000",
+                    "definition": {
+                        "type": "[http://id.tincanapi.com/activitytype/lms](http://id.tincanapi.com/activitytype/lms)",
+                        "name": {
+                            "en": "Moodle"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "timestamp": "2025-06-03T17:05:16.000Z",
+    "stored": "2025-06-03T17:05:16.968615+00:00",
+    "authority": {
+        "mbox": "mailto:ralph@example.com",
+        "objectType": "Agent"
+    }
+}
+```
+
+#### Análise do Exemplo
+
+Analisando este Statement, podemos identificar claramente as propriedades que você descreveu:
+
+* **`id`**: `afe7ef2e-bbc0-4ed2-b754-7b268aef8830` é o identificador único desta declaração específica.
+* **`actor`**: O ator é o aluno identificado pela conta (`account`) de nome `"4"` na plataforma (`homePage`) `http://localhost:8000`. Isso corresponde ao "Eu" da frase "Eu fiz isso".
+* **`verb`**: O verbo é `"completed"` (completou), que, conforme a descrição, está no tempo passado, indicando a ação que o ator realizou.
+* **`object`**: O objeto é a atividade que foi completada. Neste caso, foi a `"String Variables Review Quiz Attempt 11"` (Tentativa 11 do Quiz de Revisão de Variáveis String).
+* **`result`**: O resultado mostra o desempenho do aluno:
+    * **`score`**: Atingiu uma pontuação bruta (`raw`) de `60.60609` de um máximo (`max`) de `100`, resultando em uma pontuação escalada (`scaled`) de `0.21...`.
+    * **`completion`**: O valor `true` indica que a atividade foi concluída.
+    * **`success`**: O valor `false` indica que, apesar de ter completado, o aluno não atingiu a nota para ser considerado aprovado.
+    * **`duration`**: A tentativa durou `PT165S` (165 segundos).
+* **`context`**: O contexto fornece informações adicionais valiosas:
+    * **`platform`**: A plataforma usada foi o `"Moodle"`.
+    * **`registration`**: O UUID `2d25...` identifica a inscrição específica do aluno nesta atividade ou curso.
+    * **`contextActivities`**: Mostra a hierarquia da atividade. A tentativa de quiz (`parent`) faz parte do "String Variables Review Quiz", que, por sua vez, está dentro do curso "Python for Beginners 1 - Python Language Basics". A categoria (`category`) identifica a instância do Moodle.
+* **`timestamp`**: A ação ocorreu em `2025-06-03T17:05:16.000Z`.
+* **`stored`**: O LRS armazenou esta declaração em `2025-06-03T17:05:16.968615+00:00`.
+* **`authority`**: A autoridade que validou a declaração é identificada pelo email `mailto:ralph@example.com`, que seria o sistema ou o usuário autenticado no LRS.
