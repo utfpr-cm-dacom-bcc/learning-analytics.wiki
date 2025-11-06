@@ -5,7 +5,7 @@ Para avaliar o desempenho do aluno e o impacto das atividades pedagógicas, é p
 ### Métricas Propostas por Leitão (2017)
 Leitão (2017), baseando-se nos trabalhos de Biswas e Ghosh (2007), propôs a adoção de um conjunto de cinco métricas relevantes para avaliar o impacto de uma aula e o desempenho do estudante em questionários avaliativos dentro do AVA.
 
-1. **Métrica de Pontuação**: Esta é uma métrica clássica que calcula a média obtida por um estudante em atividades avaliativas. Ela é determinada como o produto do valor de cada questão pelo total de respostas corretas (TRC). Por exemplo, em um questionário de seis questões com pontuação total de 10 pontos, um estudante que acerta todas as seis questões obtém 10 pontos. Essa métrica oferece uma visão geral do desempenho do estudante em termos de respostas corretas. Pode ser expressa pela Equação 4.1 (Leitão, 2017, p. 34):
+1. **[[Métrica de Pontuação]]**: Esta é uma métrica clássica que calcula a média obtida por um estudante em atividades avaliativas. Ela é determinada como o produto do valor de cada questão pelo total de respostas corretas (TRC). Por exemplo, em um questionário de seis questões com pontuação total de 10 pontos, um estudante que acerta todas as seis questões obtém 10 pontos. Essa métrica oferece uma visão geral do desempenho do estudante em termos de respostas corretas. Pode ser expressa pela Equação 4.1 (Leitão, 2017, p. 34):
 
 $$
 Pts=(10/TotalDeQuestões)*TRC
