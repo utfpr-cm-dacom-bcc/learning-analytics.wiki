@@ -36,7 +36,7 @@ As métricas de engajamento propostas por Li _et al_. (2021) incluem:
 
 4. **Porcentagem de Feedback Lido (_Percentage of feedback read_ - FR)**: Mede o número de feedbacks lidos pelos estudantes dividido pelo número total de feedbacks de atividades individuais na seção.
 
-5. **Tentativas por Questionário (_Attempts per quiz_ - QA)**: Refere-se ao número total de tentativas de questionários realizadas pelo estudante dividido pelo número de questionários na seção.
+5. **[[Tentativas por Questionário (_Attempts per quiz_ - QA)]]**: Refere-se ao número total de tentativas de questionários realizadas pelo estudante dividido pelo número de questionários na seção.
 
 Os resultados do estudo de Li _et al_. (2021) indicaram que todas essas métricas de engajamento estão positivamente correlacionadas com a nota final dos alunos, sendo preditores significativos do desempenho. Embora a relação entre engajamento e resultados de aprendizagem possa ser mais complexa do que uma simples linearidade, esses achados reforçam a importância de monitorar o comportamento dos alunos em AVAs para compreender e otimizar o processo de ensino-aprendizagem. Notavelmente, o “tempo total gasto na plataforma” foi o preditor menos significativo entre as métricas de engajamento neste estudo, o que pode ser atribuído a diferentes formas de registro de tempo pelos LMSs e ao  “ruído” introduzido por janelas de navegador abertas sem atividade real.
 
