@@ -32,7 +32,7 @@ As métricas de engajamento propostas por Li _et al_. (2021) incluem:
 
 2. **Tempo Total Gasto em Visitas Reais (_Total time spent in real visits_ - TT)**: Corresponde ao tempo total, em horas, gasto em todas as visitas reais à plataforma (onde o conteúdo é visualizado e o usuário continua ativo).
 
-3. **Porcentagem do Curso Acessado (_Percentage of course accessed_ - CA)**: Indica o número de conteúdos visitados pelo estudante dividido pelo número total de conteúdos acessados pelos estudantes na seção do curso.
+3. **[[Porcentagem do Curso Acessado]] (_Percentage of course accessed_ - CA)**: Indica o número de conteúdos visitados pelo estudante dividido pelo número total de conteúdos acessados pelos estudantes na seção do curso.
 
 4. **[[Porcentagem de Feedback Lido]] (_Percentage of feedback read_ - FR)**: Mede o número de feedbacks lidos pelos estudantes dividido pelo número total de feedbacks de atividades individuais na seção.
 
