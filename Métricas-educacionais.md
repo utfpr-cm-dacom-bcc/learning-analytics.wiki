@@ -34,7 +34,7 @@ As métricas de engajamento propostas por Li _et al_. (2021) incluem:
 
 3. **Porcentagem do Curso Acessado (_Percentage of course accessed_ - CA)**: Indica o número de conteúdos visitados pelo estudante dividido pelo número total de conteúdos acessados pelos estudantes na seção do curso.
 
-4. **Porcentagem de Feedback Lido (_Percentage of feedback read_ - FR)**: Mede o número de feedbacks lidos pelos estudantes dividido pelo número total de feedbacks de atividades individuais na seção.
+4. **[[Porcentagem de Feedback Lido]] (_Percentage of feedback read_ - FR)**: Mede o número de feedbacks lidos pelos estudantes dividido pelo número total de feedbacks de atividades individuais na seção.
 
 5. **[[Tentativas por Questionário]] (_Attempts per quiz_ - QA)**: Refere-se ao número total de tentativas de questionários realizadas pelo estudante dividido pelo número de questionários na seção.
 
