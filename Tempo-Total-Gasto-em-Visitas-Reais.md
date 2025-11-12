@@ -9,7 +9,7 @@ O objetivo é medir o tempo de engajamento ativo do usuário dentro da plataform
 1.  A métrica é calculada a partir de uma lista completa de *statements* xAPI.
 2.  Os *statements* são primeiramente ordenados cronologicamente por `timestamp` e depois agrupados por usuário (`actor.account.name`).
 3.  O script itera pela linha do tempo de cada usuário:
-    * Quando um verbo `logged in` é encontrado, ele marca o `timestamp` como à  `login_time` e inicia uma nova sessão.
+    * Quando um verbo `logged in` é encontrado, ele marca o `timestamp` com à variavel `login_time` e inicia uma nova sessão.
     * Qualquer *statement* subsequente que **não** seja um `logged in` atualiza o `timestamp` da `last_activity_before_next_login`.
     * Quando o próximo `logged in` é encontrado (ou se os *statements* do usuário acabarem), a sessão anterior é "fechada".
 4.  A duração da sessão é calculada usando a fórmula:
