@@ -21,3 +21,8 @@ O objetivo é medir o tempo de engajamento ativo do usuário dentro da plataform
     * `tempo_passado`: A duração total da sessão, formatada como `PT{segundos}S`.
 
 Essa métrica é útil para obter uma estimativa mais precisa do tempo que os alunos realmente passam interagindo com o conteúdo do curso.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_tempo_total_gasto_em_visitas_reais.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/main/gerador-de-medida/src/metricas/metrica_tempo_total_gasto_em_visitas_reais.py)
+* **Função responsável:** `calcular_tempo_total_gasto_em_visitas_reais(statements)`
