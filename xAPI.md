@@ -124,7 +124,7 @@ O JSON a seguir representa um aluno que completou uma tentativa de um questioná
 
 #### Análise do Exemplo
 
-Analisando este Statement, podemos identificar claramente as propriedades que você descreveu:
+Analisando este Statement, podemos identificar claramente as propriedades do Statement:
 
 * **`id`**: `afe7ef2e-bbc0-4ed2-b754-7b268aef8830` é o identificador único desta declaração específica.
 * **`actor`**: O ator é o aluno identificado pela conta (`account`) de nome `"4"` na plataforma (`homePage`) `http://localhost:8000`. Isso corresponde ao "Eu" da frase "Eu fiz isso".
