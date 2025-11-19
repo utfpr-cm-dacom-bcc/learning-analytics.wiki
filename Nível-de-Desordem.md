@@ -20,3 +20,7 @@ Campos necessários:
 - `timestamp` (para estabelecer a ordem de realização pelo aluno)
 
 P.S.: Vale ressaltar que, embora o banco de dados do [[Moodle]] armazene as resoluções parciais (o que permite ao professor visualizar tentativas "em andamento"), o plugin nativo de xAPI não exporta esses dados intermediários. Alterar o [[Moodle]] para enviar esses registros exigiria uma customização complexa no código PHP do plugin para interceptar eventos de salvamento de página, além de ser necessário remover a lógica de envio em lote para garantir o recebimento das questões na ordem correta.
+
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_nivel_desordem.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/f0cd187e35770109afe62c98f7828e5df38e0056/gerador-de-medida/src/metricas/metrica_nivel_desordem.py)
+* **Função responsável:** `calcular_nivel_desordem(caminho_arquivo_entrada, caminho_arquivo_saida, D)`
