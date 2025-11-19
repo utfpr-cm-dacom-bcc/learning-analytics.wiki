@@ -20,3 +20,8 @@ O resultado gerado é um arquivo JSON com as seguintes informações por usuári
 - Timestamp,
 - Matéria,
 - Atividade.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_tempo.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/main/gerador-de-medida/src/metricas/metrica_tempo.py)
+* **Função responsável:** `calcular_tempo_resposta(statements)`
