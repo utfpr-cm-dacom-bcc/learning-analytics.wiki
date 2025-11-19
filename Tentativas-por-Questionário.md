@@ -18,3 +18,8 @@ O objetivo é registrar apenas o maior número de tentativa por atividade, evita
 - Número da tentativa mais recente.
 
 Essa métrica é útil para entender o comportamento de reenvio e repetição de tentativas pelos estudantes.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_tentativas_por_questionario.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/main/gerador-de-medida/src/metricas/metrica_tentativas_por_questionario.py)
+* **Função responsável:** `calcular_tentativas_por_questionario(statements)`
