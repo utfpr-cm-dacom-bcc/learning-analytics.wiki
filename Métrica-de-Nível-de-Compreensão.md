@@ -34,3 +34,8 @@ Os *statements* xAPI registram a interação (quem fez, o que fez, quando fez), 
    Para determinar se o "Tempo de Resposta" foi adequado, seria necessário um tempo estimado de referência para cada questão (definido pelo professor ou calculado via média histórica de tentativas). No entanto, como os dados disponíveis se limitam aos *statements* de log brutos, **os registros atuais não possuem o valor de tempo de resposta individualizado por questão**. Além disso, os *statements* das questões são enviados em lote com *timestamps* idênticos na conclusão da atividade, impossibilitando a obtenção precisa desse dado sem uma alteração estrutural no funcionamento do plugin Logstore xAPI do [[Moodle]].
 
 Dessa forma, a construção de uma métrica de Nível de Compreensão baseada na complexidade e no desvio requer um enriquecimento de dados que transcende a capacidade atual do plugin de *logstore* xAPI padrão. No entanto, foi desenvolvida inicialmente uma função para o cálculo da métrica, considerando a premissa de que esses valores poderão ser fornecidos em implementações futuras.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_nivel_compreensao.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/main/gerador-de-medida/src/metricas/metrica_nivel_compreensao.py)
+* **Função responsável:** `calcular_nivel_compreensao(arquivo_json, caminho_saida)`
