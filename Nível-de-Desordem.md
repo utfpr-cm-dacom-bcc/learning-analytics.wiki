@@ -6,7 +6,7 @@
 
 - Para calcular essa métrica, comparamos:
   1. A **ordem ideal**: Inferida pelos IDs das atividades (assumindo que IDs sequenciais representam a ordem de criação/apresentação).
-  2. A **ordem real**: A sequência temporal em que o aluno completou (`completed`) ou visualizou (`viewed`) as atividades.
+  2. A **ordem real**: A sequência temporal em que o aluno completou (`completed`) 
 
 - **Adaptação Técnica:** Originalmente, esta métrica focaria na ordem das *questões* dentro de um quiz. Contudo, os statements xAPI do [[Moodle]] são enviados em lote ao final da tentativa, gerando *timestamps* idênticos que impedem a reconstrução da ordem de resposta intra-quiz. Por isso, a métrica foi adaptada para analisar a **macronavegação** entre atividades, onde os *timestamps* são distintos e confiáveis.
 
