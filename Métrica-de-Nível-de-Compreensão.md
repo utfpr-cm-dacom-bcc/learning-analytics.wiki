@@ -16,7 +16,7 @@ A aplicação da Equação exige parâmetros que não estão disponíveis ou nã
     * Índice de Dificuldade do Conceito (IDC);
     * Índice de Dificuldade da Questão (IDQ).
 
-Eles são organizados por números de 1 a 5, sendo 1 fácil, 3 médio e 5 difícil.
+    Eles são organizados por números de 1 a 5, sendo 1 fácil, 3 médio e 5 difícil.
 Os *statements* xAPI registram a interação (quem fez, o que fez, quando fez), mas não carregam metadados pedagógicos sobre a complexidade do objeto de aprendizagem. Não é possível realizar uma "adivinhação" ou inferência desses valores sem uma base de dados externa (Seria possivel gerar o índice a partir da média da nota dos alunos de outra turma) ou uma curadoria prévia de conteúdo que classifique cada questão. 
 
 2. **Complexidade no Cálculo do Desvio:**
@@ -26,9 +26,9 @@ Os *statements* xAPI registram a interação (quem fez, o que fez, quando fez), 
 
    Os valores de Desvio são organizados da seguinte maneira:
 
-| Parâmetro | Correto | Próximo ao correto | Valor médio | Valor abaixo da média | Não tem ideia |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Desvio** | 5 | 4 | 3 | 2 | 0 |
+    | Parâmetro | Correto | Próximo ao correto | Valor médio | Valor abaixo da média | Não tem ideia |
+    | :--- | :---: | :---: | :---: | :---: | :---: |
+    | **Desvio** | 5 | 4 | 3 | 2 | 0 |
 
 3. **Dados de Tempo Insuficientes para Calibragem:**
    Para determinar se o "Tempo de Resposta" foi adequado, seria necessário um tempo estimado de referência para cada questão (definido pelo professor ou calculado via média histórica de tentativas). No entanto, como os dados disponíveis se limitam aos *statements* de log brutos, **os registros atuais não possuem o valor de tempo de resposta individualizado por questão**. Além disso, os *statements* das questões são enviados em lote com *timestamps* idênticos na conclusão da atividade, impossibilitando a obtenção precisa desse dado sem uma alteração estrutural no funcionamento do plugin Logstore xAPI do [[Moodle]].
