@@ -19,5 +19,5 @@ Além disso, é necessário verificar a existência dos campos:
 - `context.contextActivities.parent` (para agrupar as questões por tentativa de quiz)
 - `stored` (para reconstruir a ordem das respostas com maior precisão)
 
-**Importante:**  
-Sem a ordem original das questões (fornecida, por exemplo, via integração com a API do Moodle ou por dados exportados do banco), não é possível calcular a métrica de desordem com precisão total. 
+**Importante:**
+Sem a ordem original das questões (fornecida, por exemplo, via integração com a API do Moodle ou por dados exportados do banco), não é possível calcular a métrica de desordem com precisão total. Porém, na falta de dados precisos, podemos estimar a ordem original pelo ID da questão. Na maioria dos casos, se o professor criar as questões em ordem, elas também serão apresentadas nessa sequência, refletindo a numeração dos IDs.
