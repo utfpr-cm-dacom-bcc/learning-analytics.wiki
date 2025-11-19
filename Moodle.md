@@ -58,7 +58,10 @@ Exemplificando:
 * Geração de Declarações: Cada interação relevante do usuário no Moodle (ex: "Aluno A visualizou um recurso", "Professor B avaliou uma tarefa", "Aluno C respondeu a um questionário") é convertida em uma Declaração xAPI.
 * Mapeamento de Verbos e Atividades: O plugin geralmente inclui um conjunto padrão de mapeamentos que traduzem os eventos internos do Moodle (ex: **mod_quiz_attempt_submitted**) para Verbos xAPI reconhecidos (e.g., "respondeu", "completou") e as Atividades do Moodle para Objetos xAPI com seus respectivos identificadores.
 * Configuração do LRS: Os administradores do Moodle configuram o plugin com os detalhes do LRS de destino (URL, credenciais de autenticação), para onde as Declarações xAPI serão enviadas.
-* Dados Inclusos nas Declarações: Além do padrão **actor-verb-object**, o Logstore xAPI enriquece as Declarações com informações adicionais, utilizando propriedades xAPI como result (para pontuações de questionários, por exemplo) e **context** (incluindo o curso, módulo, e o Moodle como sistema de origem).
+* Dados Inclusos nas Declarações: Além do padrão básico *actor-verb-object*, o Logstore xAPI enriquece as Declarações com informações adicionais, utilizando propriedades como:
+    * **`result`**: Para registrar resultados da interação (como pontuações de questionários, status de conclusão ou sucesso).
+    * **`context`**: Para fornecer o contexto da atividade (incluindo dados do curso, do módulo e identificando o Moodle como sistema de origem).
+    * *(Esses valores estão detalhados e exemplificados na seção [Exemplo de Statement xAPI](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/wiki/xAPI#exemplo-de-statement-xapi) na página [[xAPI]].)*
 * Flexibilidade: Dependendo da implementação específica do plugin, pode haver opções para configurar quais eventos do Moodle devem ser rastreados ou como os dados devem ser mapeados para Declarações xAPI, permitindo uma granularidade personalizada no rastreamento.
 
 Ao registrar as interações do Moodle em um [[LRS]] via Logstore xAPI, as organizações podem ter uma visão mais rica e centralizada do progresso e engajamento dos seus aprendizes, independentemente de onde a aprendizagem ocorra.
