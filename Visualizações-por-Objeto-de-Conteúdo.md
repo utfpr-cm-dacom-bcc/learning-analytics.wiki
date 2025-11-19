@@ -23,3 +23,8 @@ O objetivo é medir o nível de engajamento ou a frequência com que os alunos r
     * `vc_visualizacoes_por_objeto`: A média de visualizações por objeto de conteúdo.
 
 Essa métrica é útil para identificar quais seções do curso contêm os conteúdos mais acessados ou revisitados pelos alunos.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_visualizacoes_por_objeto.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/main/gerador-de-medida/src/metricas/metrica_visualizacoes_por_objeto.py)
+* **Função responsável:** `calcular_visualizacoes_por_objeto(caminho_arquivo_entrada, caminho_arquivo_saida)`
