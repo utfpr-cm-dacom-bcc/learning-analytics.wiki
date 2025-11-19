@@ -22,3 +22,8 @@ O objetivo é medir a cobertura de conteúdo que cada estudante alcançou, tanto
     * Uma chave `geral` com a porcentagem de acesso total do usuário no curso.
 
 Essa métrica é útil para entender o quão completamente um estudante explorou o conteúdo do curso, permitindo identificar alunos com baixo engajamento ou seções que podem estar sendo ignoradas.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_porcentagem_do_curso_acessada.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/f0cd187e35770109afe62c98f7828e5df38e0056/gerador-de-medida/src/metricas/metrica_porcentagem_do_curso_acessada.py)
+* **Função responsável:** `calcular_porcentagem_do_curso_acessada(arquivo_json)`
