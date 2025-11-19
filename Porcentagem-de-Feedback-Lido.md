@@ -22,3 +22,8 @@ O objetivo é medir o nível de engajamento do estudante com o retorno fornecido
     * Um objeto `usuarios` contendo o ID de cada estudante e suas métricas individuais: `feedbacks_disponiveis`, `feedbacks_lidos` e a `fr_porcentagem_lida` calculada.
 
 Essa métrica é útil para entender quais alunos estão ativamente buscando e consumindo o feedback fornecido pelos instrutores.
+
+---
+### Detalhes de Implementação
+* **Arquivo:** [`gerador-de-medida/src/metricas/metrica_proporcao_reviews_lidos.py`](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/blob/f0cd187e35770109afe62c98f7828e5df38e0056/gerador-de-medida/src/metricas/metrica_proporcao_reviews_lidos.py)
+* **Função responsável:** `calcular_feedback_lido_por_usuario(caminho_entrada, caminho_saida)`
