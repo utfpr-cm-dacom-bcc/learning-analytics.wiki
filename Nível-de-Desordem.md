@@ -18,3 +18,5 @@ Campos necessários:
 - `object.id` (para inferir a ordem original via ID numérico)
 - `context.contextActivities.parent` (para agrupar por seção do curso)
 - `timestamp` (para estabelecer a ordem de realização pelo aluno)
+
+P.S.: Vale ressaltar que, embora o banco de dados do Moodle armazene as resoluções parciais (o que permite ao professor visualizar tentativas "em andamento"), o plugin nativo de xAPI não exporta esses dados intermediários. Alterar o Moodle para enviar esses registros exigiria uma customização complexa no código PHP do plugin para interceptar eventos de salvamento de página, além de ser necessário remover a lógica de envio em lote para garantir o recebimento das questões na ordem correta.
