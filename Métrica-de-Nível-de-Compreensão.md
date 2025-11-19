@@ -6,7 +6,7 @@ No entanto, esta métrica não pôde ser implementada no escopo atual do projeto
 
 #### Limitações Técnicas e Inviabilidade:
 
-A aplicação da Equação 4.3 (Leitão, 2017) exige parâmetros que não estão disponíveis ou não podem ser deduzidos com precisão apenas através dos *statements* xAPI coletados. Os principais impedimentos são:
+A aplicação da Equação exige parâmetros que não estão disponíveis ou não podem ser deduzidos com precisão apenas através dos *statements* xAPI coletados. Os principais impedimentos são:
 
 1.  **Ausência de Índices de Dificuldade:**
     A métrica depende de quatro índices hierárquicos pré-definidos:
