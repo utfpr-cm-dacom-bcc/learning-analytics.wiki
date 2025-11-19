@@ -11,7 +11,7 @@
 - **Adaptação Técnica:** Originalmente, esta métrica focaria na ordem das *questões* dentro de um quiz. Contudo, os statements xAPI do [[Moodle]] são enviados em lote ao final da tentativa, gerando *timestamps* idênticos que impedem a reconstrução da ordem de resposta intra-quiz. Por isso, a métrica foi adaptada para analisar a **macronavegação** entre atividades, onde os *timestamps* são distintos e confiáveis.
 
 - Os statements utilizados devem conter verbos de conclusão ou visualização, como:
-`http://adlnet.gov/expapi/verbs/completed` ou `viewed`
+`http://adlnet.gov/expapi/verbs/completed`
 
 Campos necessários:
 - `actor.account.name` (identificador do estudante)
