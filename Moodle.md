@@ -44,7 +44,7 @@ Os principais objetivos do Logstore xAPI são:
 * **Estender as capacidades de rastreamento do Moodle**: Complementar os relatórios internos do Moodle com a flexibilidade e granularidade do xAPI.
 
 ### Funcionamento e Propriedades Chave
-O Logstore xAPI funciona interceptando os eventos de log do Moodle e, com base em regras de mapeamento, transformando-os em Declarações xAPI padronizadas (formato actor-verb-object). Isso significa que o plugin é composto por três partes: um Expansor, um Tradutor e um Emissor. Cada entrada de log passa por cada uma dessas partes em um processo de seis etapas antes de finalmente chegar ao [[LRS]]:
+O Logstore xAPI funciona interceptando os eventos de log do Moodle e, com base em regras de [mapeamento](https://github.com/xAPI-vle/moodle-logstore_xapi/blob/master/src/transformer/get_event_function_map.php), transformando-os em Declarações xAPI padronizadas (formato actor-verb-object). Isso significa que o plugin é composto por três partes: um Expansor, um Tradutor e um Emissor. Cada entrada de log passa por cada uma dessas partes em um processo de seis etapas antes de finalmente chegar ao [[LRS]]:
 
 1. O _plugin_ passa a entrada de log do **logstore_standard_log** (o sistema de registro padrão do Moodle) para o Expansor.
 2. O Expansor expande a entrada de log com dados adicionais relevantes provenientes do banco de dados do Moodle.
@@ -56,8 +56,11 @@ O Logstore xAPI funciona interceptando os eventos de log do Moodle e, com base e
 Exemplificando:
 
 * Geração de Declarações: Cada interação relevante do usuário no Moodle (ex: "Aluno A visualizou um recurso", "Professor B avaliou uma tarefa", "Aluno C respondeu a um questionário") é convertida em uma Declaração xAPI.
-* Mapeamento de Verbos e Atividades: O plugin geralmente inclui um conjunto padrão de mapeamentos que traduzem os eventos internos do Moodle (ex: **mod_quiz_attempt_submitted**) para Verbos xAPI reconhecidos (e.g., "respondeu", "completou") e as Atividades do Moodle para Objetos xAPI com seus respectivos identificadores.
+
+* Mapeamento de Verbos e Atividades: O plugin geralmente inclui um conjunto padrão de [mapeamentos](https://github.com/xAPI-vle/moodle-logstore_xapi/blob/master/src/transformer/get_event_function_map.php) que traduzem os eventos internos do Moodle (ex: **\mod_quiz\event\attempt_submitted**) para Verbos xAPI reconhecidos (e.g., "respondeu", "completou") e as Atividades do Moodle para Objetos xAPI com seus respectivos identificadores.
+
 * Configuração do LRS: Os administradores do Moodle configuram o plugin com os detalhes do LRS de destino (URL, credenciais de autenticação), para onde as Declarações xAPI serão enviadas.
+
 * Dados Inclusos nas Declarações: Além do padrão básico *actor-verb-object*, o Logstore xAPI enriquece as Declarações com informações adicionais, utilizando propriedades como:
     * **`result`**: Para registrar resultados da interação (como pontuações de questionários, status de conclusão ou sucesso).
     * **`context`**: Para fornecer o contexto da atividade (incluindo dados do curso, do módulo e identificando o Moodle como sistema de origem).
