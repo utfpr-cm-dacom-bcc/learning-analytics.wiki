@@ -10,7 +10,7 @@ A comunicação em xAPI entre o LRP (cliente) e o LRS (servidor) é feita por me
 
 Existem diversas implementações de servidores LRS disponíveis no mercado, que variam entre soluções de código aberto (open source), comerciais, independentes (standalone) ou integradas em plataformas maiores.
 
-No campo do código aberto, uma das implementações mais populares é o [SQL LRS](https://www.sqllrs.com/) da Yet Analytics. Distribuído sob a licença Apache 2.0, ele é flexível para implantação em servidores próprios ou contêineres Docker e utiliza um banco de dados SQL para armazenar as declarações xAPI, facilitando a consulta por ferramentas de Business Intelligence e análise. Outra plataforma robusta é o LearningLocker, que além de um LRS totalmente compatível, já inclui ferramentas de visualização e dashboards para análise.
+No campo do código aberto, uma das implementações mais populares é o [SQL LRS](https://www.sqllrs.com/) da Yet Analytics. Distribuído sob a licença Apache 2.0, ele é flexível para implantação em servidores próprios ou contêineres Docker e utiliza um banco de dados SQL para armazenar as declarações xAPI, facilitando a consulta por ferramentas de Business Intelligence e análise. Outra plataforma robusta é o [LearningLocker](https://github.com/LearningLocker/learninglocker), que além de um LRS totalmente compatível, já inclui ferramentas de visualização e dashboards para análise.
 
 ### LRS Escolhido: Ralph
 
