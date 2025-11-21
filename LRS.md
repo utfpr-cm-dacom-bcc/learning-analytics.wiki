@@ -10,4 +10,12 @@ A comunicação em xAPI entre o LRP (cliente) e o LRS (servidor) é feita por me
 
 Existem diversas implementações de servidores LRS disponíveis no mercado, que variam entre soluções de código aberto (open source), comerciais, independentes (standalone) ou integradas em plataformas maiores.
 
-No campo do código aberto, uma das implementações mais populares é o SQL LRS da Yet Analytics. Distribuído sob a licença Apache 2.0, ele é flexível para implantação em servidores próprios ou contêineres Docker e utiliza um banco de dados SQL para armazenar as declarações xAPI, facilitando a consulta por ferramentas de Business Intelligence e análise. Outra plataforma robusta é o LearningLocker, que além de um LRS totalmente compatível, já inclui ferramentas de visualização e dashboards para análise. Adicionalmente, o Ralph xAPI, desenvolvido pela Open FUN em Python com o framework Django, destaca-se por ser uma solução leve, escalável e de fácil implantação, ideal para projetos que já utilizam tecnologias Python.
+No campo do código aberto, uma das implementações mais populares é o SQL LRS da Yet Analytics. Distribuído sob a licença Apache 2.0, ele é flexível para implantação em servidores próprios ou contêineres Docker e utiliza um banco de dados SQL para armazenar as declarações xAPI, facilitando a consulta por ferramentas de Business Intelligence e análise. Outra plataforma robusta é o LearningLocker, que além de um LRS totalmente compatível, já inclui ferramentas de visualização e dashboards para análise.
+
+### LRS Escolhido: Ralph
+
+Para este projeto, a solução de LRS escolhida foi o [Ralph](https://github.com/openfun/ralph). Desenvolvido em Python pela Open FUN, o Ralph se destaca por transcender a função de um simples banco de dados de armazenamento, operando como uma "caixa de ferramentas" (*toolbox*) completa e modular para *Learning Analytics*.
+
+Sua arquitetura flexível permite que ele seja utilizado de três formas distintas: como um servidor LRS compatível com os padrões da ADL; como uma biblioteca Python para integração direta em scripts; e, notadamente, através de sua [Interface de Linha de Comando (CLI)](https://openfun.github.io/ralph/latest/tutorials/cli/). Esta última funcionalidade é essencial para a construção de *pipelines* de dados robustos, facilitando tarefas de validação, limpeza e conversão de grandes volumes de registros de forma eficiente.
+
+Além da versatilidade, a escolha justifica-se pelo seu caráter *open source* (licença MIT/Apache), que elimina riscos de *vendor lock-in*, e pelo suporte nativo a *backends* de alto desempenho, como Elasticsearch e ClickHouse, garantindo a escalabilidade necessária para o processamento massivo de dados educacionais.
