@@ -12,6 +12,14 @@ Existem diversas implementações de servidores LRS disponíveis no mercado, que
 
 No campo do código aberto, uma das implementações mais populares é o [SQL LRS](https://www.sqllrs.com/) da Yet Analytics. Distribuído sob a licença Apache 2.0, ele é flexível para implantação em servidores próprios ou contêineres Docker e utiliza um banco de dados SQL para armazenar as declarações xAPI, facilitando a consulta por ferramentas de Business Intelligence e análise. Outra plataforma robusta é o [LearningLocker](https://github.com/LearningLocker/learninglocker), que além de um LRS totalmente compatível, já inclui ferramentas de visualização e dashboards para análise.
 
+### API REST: Recursos e Métodos
+
+O LRS opera sob o estilo arquitetural **REST** (*Representational State Transfer*), disponibilizando uma API HTTP padronizada para a troca de dados. A comunicação ocorre através de *endpoints* (recursos) específicos, manipulados pelos verbos HTTP padrão (`GET`, `PUT`).
+
+* **Statement API (`/statements`):** É o recurso principal para o armazenamento e recuperação de dados.
+    * **`PUT` / `POST`:** Utilizados para gravar novas Declarações (registros de aprendizagem) e enviar anexos. No contexto do projeto, o plugin [Logstore xAPI](https://github.com/utfpr-cm-dacom-bcc/learning-analytics/wiki/Moodle#logstore-xapi) faz uso desses métodos.
+    * **`GET`:** Utilizado para consultar o histórico de atividades, permitindo filtros complexos por ator, verbo, atividade ou período de tempo. Mais detalhes sobre a implementação podem ser encontrados na [wiki da documentação](https://opensource.ieee.org/xapi/xapi-base-standard-documentation/-/blob/main/9274.1.1%20xAPI%20Base%20Standard%20for%20LRSs.md#get-request).
+
 ### LRS Escolhido: Ralph
 
 Para este projeto, a solução de LRS escolhida foi o [Ralph](https://github.com/openfun/ralph). Desenvolvido em Python pela Open FUN, o Ralph se destaca por transcender a função de um simples banco de dados de armazenamento, operando como uma "caixa de ferramentas" (*toolbox*) completa e modular para *Learning Analytics*.
