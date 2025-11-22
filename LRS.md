@@ -2,7 +2,7 @@
 
 A função principal de um Learning Record Store (LRS) é armazenar e recuperar Statements (declarações), que são a forma padronizada de evidência para qualquer experiência ou evento de aprendizagem rastreado no xAPI.
 
-No fluxo de dados, os Learning Record Providers (LRPs) – clientes xAPI que enviam dados – criam Learning Records e os enviam para um ou mais LRSs. O LRS armazena esses registros e os disponibiliza a qualquer cliente autorizado. Um Learning Record Consumer (LRC) é um tipo de cliente que acessa e utiliza esses dados.
+No fluxo de dados, os Learning Record Providers (LRPs) – clientes xAPI que enviam dados – criam Learning Records e os enviam para um ou mais LRSs. O LRS armazena esses registros e os disponibiliza a qualquer cliente autorizado. Um Learning Record Consumer ([[LRC]]) é um tipo de cliente que acessa e utiliza esses dados.
 
 A comunicação em xAPI entre o LRP (cliente) e o LRS (servidor) é feita por meio de requisições HTTP e segue as diretrizes do estilo de arquitetura de software REST (Representational State Transfer). O LRS interage via métodos HTTP RESTful para os recursos definidos na especificação.
 
