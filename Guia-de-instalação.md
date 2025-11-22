@@ -56,7 +56,7 @@ Após a instalação, você precisa de um curso para trabalhar.
 1.  **Baixar o Curso:**
     Acesse o link abaixo para baixar um curso de exemplo (*Python para Iniciantes*) do Moodle.net:
 
-      * [Download: Python for Beginners](https://moodle.net/resource/uHFOIHUh/python-for-beginners)](https://moodle.net/resource/uHFOIHUh/python-for-beginners)
+      * [Download: Python for Beginners](https://moodle.net/resource/uHFOIHUh/python-for-beginners)
 
 2.  **Desativar a Restauração Assíncrona:**
     Isso é importante para evitar *timeouts* em ambientes de teste locais.
