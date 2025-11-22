@@ -33,7 +33,7 @@ bin/moodle-docker-wait-for-db
 
 ### 2\. Acessar e Instalar o Moodle
 
-1.  Abra seu navegador e acesse: [http://localhost:8000](https://www.google.com/search?q=http://localhost:8000)](https://www.google.com/search?q=http://localhost:8000).
+1.  Abra seu navegador e acesse: http://localhost:8000.
 2.  Siga as instruções de instalação apresentadas na tela.
 3.  Quando solicitado, configure o fuso horário (**Timezone**) para: `America/Sao_Paulo`.
 
@@ -85,7 +85,7 @@ Siga os passos abaixo para adicionar o plugin xAPI ao seu Moodle.
 
 1.  **Baixar o Plugin:**
 
-      * Acesse a página oficial: [Logstore xAPI - Moodle Plugins](https://moodle.org/plugins/logstore_xapi)](https://moodle.org/plugins/logstore_xapi).
+      * Acesse a página oficial: [Logstore xAPI - Moodle Plugins](https://moodle.org/plugins/logstore_xapi).
       * Baixe a versão `2025021100` (ou a mais recente compatível com sua versão do Moodle).
 
 2.  **Instalar via Interface do Moodle:**
@@ -135,7 +135,7 @@ Se você encontrar um erro de permissão durante a instalação, siga os passos 
 2.  **Clonar o Repositório:**
 
     ```bash
-    git clone [https://github.com/openfun/ralph.git](https://github.com/openfun/ralph.git)
+    git clone https://github.com/openfun/ralph.git
     ```
 
 3.  **Correção de Dependência (Em caso de erro):**
