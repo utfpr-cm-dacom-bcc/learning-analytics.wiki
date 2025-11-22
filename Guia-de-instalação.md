@@ -33,7 +33,7 @@ bin/moodle-docker-wait-for-db
 
 ### 2\. Acessar e Instalar o Moodle
 
-1.  Abra seu navegador e acesse: [[http://localhost:8000](https://www.google.com/search?q=http://localhost:8000)](https://www.google.com/search?q=http://localhost:8000).
+1.  Abra seu navegador e acesse: [http://localhost:8000](https://www.google.com/search?q=http://localhost:8000)](https://www.google.com/search?q=http://localhost:8000).
 2.  Siga as instruções de instalação apresentadas na tela.
 3.  Quando solicitado, configure o fuso horário (**Timezone**) para: `America/Sao_Paulo`.
 
@@ -56,7 +56,7 @@ Após a instalação, você precisa de um curso para trabalhar.
 1.  **Baixar o Curso:**
     Acesse o link abaixo para baixar um curso de exemplo (*Python para Iniciantes*) do Moodle.net:
 
-      * [[Download: Python for Beginners](https://moodle.net/resource/uHFOIHUh/python-for-beginners)](https://moodle.net/resource/uHFOIHUh/python-for-beginners)
+      * [Download: Python for Beginners](https://moodle.net/resource/uHFOIHUh/python-for-beginners)](https://moodle.net/resource/uHFOIHUh/python-for-beginners)
 
 2.  **Desativar a Restauração Assíncrona:**
     Isso é importante para evitar *timeouts* em ambientes de teste locais.
@@ -85,7 +85,7 @@ Siga os passos abaixo para adicionar o plugin xAPI ao seu Moodle.
 
 1.  **Baixar o Plugin:**
 
-      * Acesse a página oficial: [[Logstore xAPI - Moodle Plugins](https://moodle.org/plugins/logstore_xapi)](https://moodle.org/plugins/logstore_xapi).
+      * Acesse a página oficial: [Logstore xAPI - Moodle Plugins](https://moodle.org/plugins/logstore_xapi)](https://moodle.org/plugins/logstore_xapi).
       * Baixe a versão `2025021100` (ou a mais recente compatível com sua versão do Moodle).
 
 2.  **Instalar via Interface do Moodle:**
