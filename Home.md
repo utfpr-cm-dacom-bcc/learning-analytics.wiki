@@ -8,7 +8,7 @@ Para aprofundar a avaliação do desempenho, são abordadas [[métricas|Métrica
 
 A combinação dessas perspectivas metodológicas e tecnologias permite uma análise granular do comportamento do aprendiz, fornecendo insights valiosos para educadores. Ao transcender as limitações dos sistemas de registro tradicionais, esta integração viabiliza diagnósticos mais precisos, a identificação de padrões de aprendizagem, e o embasamento para estratégias pedagógicas mais personalizadas e eficazes, promovendo o sucesso acadêmico em ambientes de aprendizagem distribuídos.
 
-Para fins de acompanhamento e transparência, o cronograma de desenvolvimento, as issues e o gerenciamento das etapas deste trabalho estão disponíveis publicamente no [Quadro de Projetos do GitHub](https://github.com/orgs/utfpr-cm-dacom-bcc/projects/1). Complementarmente, para garantir a reprodutibilidade da pesquisa, disponibiliza-se o [[Guia de instalação]], que detalha os procedimentos metodológicos adotados, e a seção de [[Availiação]], onde são apresentados e discutidos os resultados das métricas obtidas.
+Para fins de acompanhamento e transparência, o cronograma de desenvolvimento, as issues e o gerenciamento das etapas deste trabalho estão disponíveis publicamente no [Quadro de Projetos do GitHub](https://github.com/orgs/utfpr-cm-dacom-bcc/projects/1). Complementarmente, para garantir a reprodutibilidade da pesquisa, disponibiliza-se o [[Guia de instalação]], que detalha os procedimentos metodológicos adotados, e a seção de [[Avaliação]], onde são apresentados e discutidos os resultados das métricas obtidas.
 
 
 
