@@ -10,25 +10,33 @@ Na primeira vez que for configurar o ambiente, siga estes passos:
 Siga as instruções baseadas no repositório oficial do [moodle-docker](https://github.com/moodlehq/moodle-docker). No terminal, exporte as variáveis e inicie os containers:
 
 ```bash
-# Exportar variáveis de ambiente
+# 1. Clonar os repositórios (Moodle e Infraestrutura)
+# Nota: Ajuste a versão do Moodle conforme necessário (ex: MOODLE_403_STABLE)
+git clone -b MOODLE_403_STABLE git://git.moodle.org/moodle.git moodle
+git clone [https://github.com/moodlehq/moodle-docker.git](https://github.com/moodlehq/moodle-docker.git) moodle-docker
+
+# 2. Entrar na pasta do Docker (todos os comandos seguintes devem ser rodados daqui)
+cd moodle-docker
+
+# 3. Exportar variáveis de ambiente principais
 export MOODLE_DOCKER_DB=mariadb
-export MOODLE_DOCKER_WWWROOT=./moodle
+export MOODLE_DOCKER_WWWROOT=../moodle
 
-# Clonar o repositório do Moodle
-git clone -b MOODLE_500_STABLE git://git.moodle.org/moodle.git $MOODLE_DOCKER_WWWROOT
+# 4. Exportar variáveis de rede (Libera o acesso sem túnel SSH)
+export MOODLE_DOCKER_WEB_HOST=192.168.2.20
+export MOODLE_DOCKER_WEB_PORT=0.0.0.0:8000
 
-# Configurar arquivo base
+# 5. Configurar o arquivo config.php na pasta da aplicação
 cp config.docker-template.php $MOODLE_DOCKER_WWWROOT/config.php
 
-# Subir os containers
+# 6. Subir os containers
 bin/moodle-docker-compose up -d
 
-# Aguardar o banco de dados
+# 7. Aguardar o banco de dados inicializar completamente
 bin/moodle-docker-wait-for-db
 
-# Nota: Após configurar, você pode derrubar o ambiente com:
-# bin/moodle-docker-compose down
-
+# Nota: Após configurar e usar, você pode desligar o ambiente com:
+bin/moodle-docker-compose down
 ```
 
 ### 2\. Acessar e Instalar o Moodle
